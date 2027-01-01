@@ -130,7 +130,7 @@ ratio_data = pd.DataFrame({
     "Asset Turnover": asset_turnover
 })
 
-ratio_data.to_csv("reports/financial_ratios.csv")
+ratio_data.to_csv("reports/financial_ratios.csv", index=False)
 
 # ROA CHART
 

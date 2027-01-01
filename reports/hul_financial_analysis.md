@@ -76,3 +76,25 @@ The analysis examines HUL's revenue growth, profitability, cash flow and financi
 The project uses Python, Pandas and Matplotlib to process financial statement data and generate visualisations.
 
 Further analysis can include liquidity ratios, debt analysis and valuation metrics.
+## Financial Performance Insights
+
+### 1. Revenue Growth
+HUL's revenue from operations increased from ₹59,144 crore in FY2022-23 to ₹61,469 crore in FY2024-25. This indicates steady growth in revenue over the three-year period.
+
+### 2. Profitability
+Profit after tax increased from ₹9,962 crore in FY2022-23 to ₹10,644 crore in FY2024-25. This suggests an improvement in the company's reported earnings.
+
+### 3. Return on Assets (ROA)
+ROA increased from 13.12% in FY2023-24 to 13.59% in FY2024-25, indicating a modest improvement in how effectively the company generated profit from its asset base.
+
+### 4. Return on Equity (ROE)
+ROE increased from 19.84% in FY2023-24 to 21.65% in FY2024-25, suggesting improved returns relative to shareholders' equity.
+
+### 5. Asset Turnover
+Asset turnover increased from 0.80 to 0.80 times (approximately), indicating broadly stable asset utilisation.
+
+## Limitations
+
+- FY2022-23 total assets and total equity data are unavailable in the current dataset, so ROA and ROE cannot be calculated for that year.
+- The analysis uses a limited set of financial metrics and does not include detailed segment-level or competitor analysis.
+- The findings depend on the accuracy and consistency of the financial data entered into the dataset.
