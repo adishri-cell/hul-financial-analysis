@@ -72,6 +72,28 @@ hul-financial-analysis/
 ```
 
 ## 6. Visualisations
+### Revenue Trend
+
+![HUL Revenue Trend](visualisations/revenue_trend.png)
+### Revenue Growth
+
+![HUL Revenue Growth](visualisations/revenue_growth.png)
+
+### Profitability Trend
+
+![HUL Profitability Trend](visualisations/profitability_trend.png)
+
+### Return on Assets
+
+![HUL Return on Assets](visualisations/return_on_assets.png)
+
+### Return on Equity
+
+![HUL Return on Equity](visualisations/return_on_equity.png)
+
+### Asset Turnover
+
+![HUL Asset Turnover](visualisations/asset_turnover.png)
 
 The project includes charts illustrating:
 
