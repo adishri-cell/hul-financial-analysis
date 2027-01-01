@@ -1,28 +1,134 @@
-# hul-financial-analysis
-Financial statement analysis of Hindustan Unilever using Python
-# HUL Financial Analysis
 
-## Project Overview
-An independent financial analysis of Hindustan Unilever Limited (HUL), combining financial statement analysis with Python-based data analysis.
+# Hindustan Unilever Limited (HUL) — Financial Analysis Using Python
 
-## Objectives
-- Analyse revenue and profitability trends.
+A financial statement analysis project examining the financial performance of Hindustan Unilever Limited across FY2022–23, FY2023–24 and FY2024–25 using Python, financial ratios and data visualisation.
+
+## 1. Project Overview
+
+This project analyses the financial performance and position of Hindustan Unilever Limited (HUL), one of India's leading FMCG companies.
+
+It combines traditional financial statement analysis with Python-based data analytics to identify trends in revenue, profitability, asset utilisation and returns.
+
+The objective is to demonstrate how programming and financial analysis can be integrated to extract meaningful insights from company financial statements.
+
+## 2. Objectives
+
+- Examine revenue and income trends.
+- Analyse profitability and operating performance.
 - Calculate key financial ratios.
-- Examine operating performance.
-- Evaluate cash flow and financial health.
-- Present findings through data visualisations.
+- Evaluate return on assets and return on equity.
+- Analyse asset utilisation and operating cash flow.
+- Communicate financial trends through data visualisations.
 
-## Tools
+## 3. Financial Metrics Analysed
+
+- Revenue from Operations
+- Total Income
+- Profit Before Tax (PBT)
+- Profit After Tax (PAT)
+- Earnings Per Share (EPS)
+- Net Profit Margin
+- Return on Assets (ROA)
+- Return on Equity (ROE)
+- Asset Turnover
+- Net Cash from Operating Activities
+
+## 4. Tools and Technologies
+
 - Python
 - Pandas
+- NumPy
 - Matplotlib
-- Jupyter Notebook
+- Visual Studio Code
+- Git and GitHub
 
-## Project Status
-Currently in development.
+## 5. Project Structure
 
-## Planned Deliverables
-- Financial dataset
-- Ratio analysis
-- Revenue and profitability visualisations
-- Financial performance report
+```text
+hul-financial-analysis/
+│
+├── data/
+│   └── financial_data.csv
+│
+├── notebooks/
+│
+├── reports/
+│   ├── financial_ratios.csv
+│   ├── hul_financial_analysis.md
+│   └── requirements.txt
+│
+├── visualisations/
+│   ├── asset_turnover.png
+│   ├── net_profit_margin.png
+│   ├── profitability_trend.png
+│   ├── return_on_assets.png
+│   ├── return_on_equity.png
+│   ├── revenue_growth.png
+│   └── revenue_trend.png
+│
+├── main.py
+├── README.md
+└── .gitignore
+```
+
+## 6. Visualisations
+
+The project includes charts illustrating:
+
+- Revenue trends
+- Revenue growth
+- Profitability trends
+- Net profit margin
+- Return on assets
+- Return on equity
+- Asset turnover
+
+These visualisations help communicate changes in HUL's financial performance over the period analysed.
+
+## 7. How to Run the Project
+
+Clone the repository:
+
+```bash
+git clone https://github.com/adishri-cell/hul-financial-analysis.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd hul-financial-analysis
+```
+
+Install the required libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the analysis:
+
+```bash
+python main.py
+```
+
+## 8. Data Sources
+
+The financial data used in this project is compiled from HUL's published annual reports.
+
+The analysis covers FY2022–23, FY2023–24 and FY2024–25.
+
+## 9. Limitations
+
+- The analysis is based on selected financial statement metrics.
+- Some ratios may be unavailable for years where the required balance sheet data is missing.
+- The results depend on the accuracy and consistency of the underlying financial data.
+- Historical financial performance does not guarantee future performance.
+
+## 10. Disclaimer
+
+This project is independently developed for educational and portfolio purposes. It does not constitute investment advice or a recommendation to buy or sell securities.
+
+---
+
+**Author:** Aadishri  
+**Project:** Financial Statement Analysis | Python | Data Analytics
